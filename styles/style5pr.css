@@ -1,0 +1,49 @@
+body{
+    background-color: #8d5cc490;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+ul li{
+    display: inline-block;
+}
+ul {
+    background: lightcoral;
+}
+li{
+    padding: 10px;
+}
+.content{
+    display: flex;
+}
+main{
+    width: 70%;
+}
+aside{
+    width: 30%;
+}
+img{
+    width:25vh;
+}
+.container{
+    display: flex;
+    align-items: center;
+    margin: 10px;
+
+}
+
+.container{
+    justify-content: space-evenly;
+}
+.aadd{
+    text-align: center;
+}
+div{
+    size: 100px;
+    background-color:#8d5cc490;
+    border: rgb(0, 0, 0) solid;
+}
+.name2{
+    size: 110px;
+    background-color:#8d5cc490;
+    padding: 60px;
+    border: rgb(0, 0, 0) solid;
+}

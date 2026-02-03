@@ -1,0 +1,44 @@
+.line li{
+    display: inline-block;
+    font-size: 50px;
+    background-color: salmon;
+    width: 60px;
+    height: 60px;
+    text-align: center;
+    margin: 5px;
+}
+.links a{
+display: block;
+color: aliceblue;
+width: 350px;
+padding: 12px 15px;
+background-color: rgb(114, 114, 227);
+margin: 8px;
+}
+.blocks div{
+    display: inline-block;
+    font-size: 50px;
+    background-color: salmon;
+    white-space: inherit;
+    width: 60px;
+    height: 60px;
+    margin: 5px;
+    text-align: center;
+    border-left: 4px;
+}
+img{
+    float: left;
+    border: 1px salmon solid;
+    size: 10px;
+}
+.imag{
+    float: right;
+}
+.post1{
+    background-color: brown;
+    color: aliceblue;
+}
+.post2{
+    background-color: brown;
+    color: aliceblue;
+}

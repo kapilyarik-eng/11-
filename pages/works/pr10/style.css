@@ -1,0 +1,166 @@
+
+@font-face {
+    font-family:Forum ;
+    src: url("../pr10/Shrift/Forum-Regular.ttf");
+}
+body {
+    font-family: Forum;
+    margin: 0;
+    padding: 20px;
+    background-color: #efefef;
+}
+.header {
+    text-align: center;
+    background: linear-gradient(to right, #863ec1, #aa40d7);
+    color: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+.header h1 {
+    margin: 10px 0 0 0;
+    font-size: 30px;
+    font-weight: normal;
+}
+.header-icon {
+    font-size: 28px;
+}
+.filtry {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 35px;
+}
+
+.imeetsa {
+    background: #e9ecef;
+    border: 1px solid #dee2e6;
+    padding: 12px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #6c757d;
+}
+.kvartirka {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.kartochki {
+    width: 30%;
+    float: left;
+    margin-right: 2.5%;
+    margin-bottom: 30px;
+    background: #f8f9fa;
+    border-radius: 12px;
+    padding: 25px 20px;
+    text-align: center;
+    height: 490px;
+    box-sizing: border-box;
+    border: 1px solid #e9ecef;
+}
+.kvartirka-img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 18px;
+}
+.kvartirka-name {
+    font-size: 17px;
+    margin: 0 0 12px 0;
+    color: #495057;
+    font-weight: 500;
+}
+.price-pered{
+    font-size: 18px;
+    color: #6c757d;
+}
+.kvartirka-podname {
+    font-size: 15px;
+    color: #6c757d;
+}
+.ploshad{
+    font-size: 15px;
+    color: #6c757d;
+}
+.kvartirka-opa, .kvartirka-podname{
+    display: inline;
+}
+.kvartirka-opa{
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+.meter{
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+.ploshad, .meter{
+    display: inline;
+}
+.price-pered, .price{
+    display: inline;
+}
+.price {
+    font-size: 26px;
+    color: #7a1294;
+    font-weight: bold;
+    margin: 12px 0 20px 0;
+}
+.podrobnee {
+    background: #f8f9fa;
+    color: #7a1294;
+    border: 2px solid #dee2e6;
+    padding: 12px 28px;
+    border-radius: 25px;
+    font-size: 15px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+.podrobnee:hover {
+    background: #ffc107;
+    border-color: #ffc107;
+    color: #333;
+}
+.repeat{
+    color: #6c757d;
+    text-align: center;
+    font-size: 45px;
+}
+button{
+    font-size: 40px;
+    border: none;
+    cursor: pointer;
+}
+.star1, .star2, .star3, .star4, .star5{
+    display: inline;
+}
+.star1, .star5{
+    opacity: 50%;
+}
+.star2, .star4{
+    opacity: 75%;
+}
+.opa{
+    font-size: 30px;
+    border: solid black;
+    justify-content: center;
+}
+.Sortirovochka{
+   margin: 5px;
+   width: 200px;
+   font-size: 25px;
+   text-align: center;
+   display: inline;
+}
+.opa1{
+    font-size: 30px;
+    color: #dee2e6;
+    background-color: rgb(165, 70, 186);
+    border: solid black;
+    justify-content: center;
+}
+.Sortirovochka, .opa, .opa1{
+    justify-content: center;
+    text-align: center;
+}

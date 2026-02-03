@@ -1,0 +1,13 @@
+body{
+    text-align: center;
+    margin:auto;
+    background-color: rgb(102, 236, 191);
+   background:url("../../../img/759264e508523919367df16904ebe5bd.jpg") no-repeat ;
+   background-size: 100% ;
+}
+h1{
+    size: 200px;
+    background-color:#8d5cc490;
+    padding: 100px;
+    border: black solid;
+}

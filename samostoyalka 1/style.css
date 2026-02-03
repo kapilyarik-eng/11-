@@ -1,0 +1,67 @@
+/* стиль для заголовка */
+h1 {
+    font-weight: 850;
+    color: rgb(34, 0, 78);
+}
+
+/* стиль шрифта абзацов 1 гр */
+p {
+    font-size: large;
+    color: rgb(0, 0, 0);
+}
+
+/* стиль, который применяется для всей страницы */
+* {
+    /*  цвет фона */
+    background-color: rgb(216, 226, 231);
+     /* шрифты */
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+/* стиль текста 2 класса */
+.text-2 {
+    font-weight: bolder;
+    font-size: 25px;
+    color: rgb(255, 0, 0);
+}
+
+/* стиль текста 3 класса */
+.text-3 {
+    font-weight: bolder;
+    font-size: 25px;
+    color: rgb(0, 0, 0);
+}
+
+/* стили для таблицы */
+table {
+    /* слитные ячейки */
+    border-collapse: collapse;
+    /* ширина на странице в % */
+    width: 7%;
+}
+
+/* стили для ячеек */
+th, td {
+    /* розовая обводка ячеек */
+    border: 5px solid rgb(255, 89, 153);
+    /* расстояние между текстом и краем ячейки */
+    padding: 8px;
+}
+
+/* стиль для заголовков таблицы 2 группы */
+th {
+    background-color: purple; 
+    color: white;             
+    text-align: center;       
+}
+
+/* стиль для заголовков таблицы 2 группы */
+.th2 {
+    background-color: white; 
+    color: red;            
+    text-align: center;       
+}
+.img {
+    border: 8px solid rgb(255, 89, 153); /* рамка */
+    margin: 20px; /* отступ */
+}
